@@ -1,63 +1,24 @@
-# Mataro
+### Henrique Mataro
 
-🎯 **Analista de TI/SEC**, com foco em **SRE / DevOps / Cloud Engineering**  
-📚 Estudando práticas modernas de **infraestrutura, automação e observabilidade** 
+Analista de TI e segurança em Maringá/PR, indo pro lado de SRE, DevOps e cloud.
+Uso Linux no dia a dia e, quando falta uma ferramenta, faço a minha.
 
----
+#### Projetos
 
-## 🛠️ Tech Stack & Ferramentas
+**[pulso](https://github.com/mataroh/pulso)**: visualizador de música que roda no terminal
 
-| Categoria | Tecnologias |
-|----------|-------------|
-| **Sistemas Operacionais** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
-| **Cloud** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) |
-| **Containerização** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
-| **Orquestração** | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) |
-| **Infraestrutura como Código (IaC)** | ![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=flat-square&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) |
-| **CI/CD** | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) |
-| **Versionamento** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
-| **Linguagens & Scripting** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white) |
-| **Monitoramento & Observabilidade** | ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) |
-| **Ambientes & Ferramentas** | ![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white) |
+<a href="https://github.com/mataroh/pulso"><img src="https://raw.githubusercontent.com/mataroh/pulso/main/docs/cordilheira.webp" width="620" alt="pulso rodando no terminal"></a>
 
----
+**[fumacel](https://github.com/mataroh/fumacel)**: mostra a saúde do Android no terminal, com uma caveira que fuma mais quando a CPU sobe
 
-## 📚 Formação em DevOps
+<a href="https://github.com/mataroh/fumacel"><img src="https://raw.githubusercontent.com/mataroh/fumacel/main/docs/caveira.gif" width="620" alt="caveira do fumacel fumando"></a>
 
-<details>
-  <summary><strong>🎓 Certificados</strong></summary>
-  <br>
+**[devops-tools-install](https://github.com/mataroh/devops-tools-install)**: script que instala Terraform, Ansible e AWS CLI no Ubuntu
 
-### 🏅 Formação DevOps
-- [**Formação DevOps – Alura**](https://github.com/mataroh/certificados/blob/master/Henrique%20Mataro%20Rocha%20-%20Forma%C3%A7%C3%A3o%20DevOps%20-%20Alura.pdf)
+#### Com o que trabalho e estudo
 
----
+Linux, Docker, Kubernetes, AWS, Terraform, Ansible, GitHub Actions, Prometheus, Grafana, Python e Bash.
 
-### 🟪 Infraestrutura como Código (IaC)
-- [Infraestrutura como código: AWS com Ansible e Terraform](https://github.com/mataroh/certificados/blob/master/Infraestrutura-como-codigo-preparando-maquinas-na-AWS-com-Ansible-e-Terraform-Alura.pdf)
-- [Ansible: Implementando infraestrutura como código](https://github.com/mataroh/certificados/blob/master/Ansible-implementando-sua-infraestrutura-como-codigo-Alura.pdf)
+Terminei a Formação DevOps da Alura em 2025. Os certificados estão [aqui](https://github.com/mataroh/certificados).
 
----
-
-### 🐳 Containers & Orquestração
-- [Docker: Criando e gerenciando containers](https://github.com/mataroh/certificados/blob/master/Docker_%20criando%20e%20gerenciando%20containers%20-%20Alura.pdf)
-
----
-
-### 🔄 CI/CD
-- [Integração Contínua: Pipeline Docker com GitHub Actions](https://github.com/mataroh/certificados/blob/master/Henrique%20Mataro%20Rocha%20-%20Curso%20Integra%C3%A7%C3%A3o%20Cont%C3%ADnua_%20Pipeline%20Docker%20no%20Github%20Actions%20-%20Alura.pdf)
-- [Pipelines e testes automatizados com GitHub Actions](https://github.com/mataroh/certificados/blob/master/Integra%C3%A7%C3%A3o%20Cont%C3%ADnua_%20pipelines%20e%20testes%20automatizados%20com%20GitHub%20Actions.pdf)
-
----
-
-### 📊 Monitoramento & Observabilidade
-- [Observabilidade: Métricas com Prometheus](https://github.com/mataroh/certificados/blob/master/Henrique%20Mataro%20Rocha%20-%20Curso%20Observabilidade_%20coletando%20m%C3%A9tricas%20de%20uma%20aplica%C3%A7%C3%A3o%20com%20Prometheus%20-%20Alura.pdf)
-- [Monitoramento: Prometheus, Grafana e Alertmanager](https://github.com/mataroh/certificados/blob/master/Henrique%20Mataro%20Rocha%20-%20Curso%20Monitoramento_%20Prometheus%2C%20Grafana%20e%20Alertmanager%20-%20Alura.pdf)
-
-</details>
-
----
-
-## 📫 Contatos
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/henriquemataro)
+[LinkedIn](https://www.linkedin.com/in/henriquemataro)
