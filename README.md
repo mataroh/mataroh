@@ -1,7 +1,6 @@
 ### Henrique Mataro
 
-Analista de TI e segurança em Maringá/PR, indo pro lado de SRE, DevOps e cloud.
-Uso Linux no dia a dia e, quando falta uma ferramenta, faço a minha.
+TI e segurança na IrrahTech. Linux, cloud e automação.
 
 #### Projetos
 
@@ -11,10 +10,8 @@ Uso Linux no dia a dia e, quando falta uma ferramenta, faço a minha.
 
 **[devops-tools-install](https://github.com/mataroh/devops-tools-install)**: script que instala Terraform, Ansible e AWS CLI no Ubuntu
 
-#### Com o que trabalho e estudo
+#### Stack
 
 Linux, Docker, Kubernetes, AWS, Terraform, Ansible, GitHub Actions, Prometheus, Grafana, Python e Bash.
-
-Terminei a Formação DevOps da Alura em 2025. Os certificados estão [aqui](https://github.com/mataroh/certificados).
 
 [LinkedIn](https://www.linkedin.com/in/henriquemataro)
